@@ -47,3 +47,22 @@ against 5.83% in current prices (U124); B53's "both were 0.465".
 
 **Consequence for the chat.** As after ADR 0057, "Ask the atlas" quotes passages ingested at an earlier commit; the
 Econ refresh in the handover now also covers these pages.
+
+## Addendum (11 December 2026): section 8 of notebook 3 brought into step
+
+A review of the three stages for the next step found that section 8 of notebook 3, the two tables the owner is to
+review, had not followed two corrections the atlas's own tables had (`analysis/atlas/content/site.yaml`):
+
+- **Row 9** still said "Patents allocated per business" and left B40 out of its evidence (this ADR, item 4 and choice
+  1). It now reads "Patents and trade marks", with B40 listed.
+- **Row 15** still said FY2025's fall in follow-up "is in new and heavy individual filers; filers seen before followed
+  up about as often", the reading ADR 0057 corrected in M35. It now reads as M35 and the atlas do: at every filing
+  volume, steepest among heavy filers, not detected either way among filers seen before.
+- **"Still to come"** said the website "stays frozen until the owner says (A32)" (lifted 3 November 2026, A34, ADR
+  0049), counted the sections to M38, and named only OQ26. It now counts M1 to M40 and names OQ26, OQ28, OQ35 and
+  whether M40 joins the third signal.
+
+Each is a dated note ("Corrected (11 December 2026; ADR 0058, addendum)") saying what the cell said, as edits to the
+two markdown cells' sources in the notebook JSON; no cell was run and no output changed. The atlas was already right,
+so no page changes. `docs/stage-3-summary.md` (its status line and section 4, which still described the freeze), the
+handover's closing sections and `docs/owner-questions.md` (OQ19, A44) were brought up to date the same day.

@@ -2,6 +2,29 @@
 
 For the next Claude Code session. Read `CLAUDE.md` first, then `docs/eda-plan.md`.
 
+**Latest (2026-12-11): a review of where the analysis stands, and section 8 brought into step** (ADR 0058, addendum).
+The owner asked what is next and what needs fixing first, then for the fixes. Found and done:
+- **Section 8 of notebook 3** (the two tables for the owner's review) had not followed two corrections the atlas's
+  tables had: row 9 said "Patents allocated" without B40 (ADR 0058), and row 15 placed FY2025's fall "in new and heavy
+  individual filers" (corrected in M35, ADR 0057). Both now read as the observations and the atlas, with dated notes.
+  "Still to come" no longer says the website is frozen, and names M39, M40, OQ26, OQ28 and OQ35. Markdown only; no
+  cell run, no output changed; the atlas needed no change.
+- **Records:** `docs/stage-3-summary.md` (status line, section 4) no longer describes the freeze; OQ19 moved to
+  Answered (A44: the atlas is published); this file's "Next, in order", "For the owner" and next ADR number at the
+  end are current (they dated from Stage 1).
+- **Checks:** ruff clean; 99 tests pass, 44 skipped (they need the lens tables); the strict atlas build passes (231
+  pages) and leaves `evidence/data/` unchanged; passages in step.
+- **Blocked here:** this environment has no `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID` or `R2_SECRET_ACCESS_KEY`, so the
+  lens tables cannot be built (nor the skipped tests, the benchmark, chart redraws or any new cell, OQ35's included).
+  The owner was asked to add them as environment variables.
+- **Not verified:** whether the Econ refresh the owner asked for at A43 was done (Econ is outside this session).
+  Until it is, "Ask the atlas" quotes the wording from before ADR 0055 to 0058.
+- **Next:** the owner's review of section 8 (15 signals, 13 gaps), with OQ26, OQ28, OQ35 and whether M40 joins the
+  third signal; then, at the owner's word, the plan's "After Stage 3". Caveats raised for that review: four fields
+  thinner in the latest filings (OQ7, OQ17, OQ18, OQ36), so FY2024 to FY2026 movements may be recording lags; B40's
+  "holds" only just clear of zero on 19 divisions and one year; M2's `agent_first_date` a batch date for a third of
+  patents (U40).
+
 **Latest (2026-11-14): the observations read against each other; nine incongruities corrected; B40's Stage 3
 outcome is now "holds"** (ADR 0058). The owner asked for an analysis of the observations for any incongruity, then for
 every correction and for the agents question to go to IP Australia (A42). Done:
@@ -1259,6 +1282,19 @@ and BLADE stays ruled out.
 
 ## Next, in order
 
+*Rewritten 11 December 2026: this list dated from Stage 1 and is kept below as history.*
+
+1. **The owner's review of section 8 of notebook 3** (15 early signals, 13 data gaps; on the atlas as "What comes
+   next"), with OQ26 (the name match), OQ28 (IP Australia's study behind M40), OQ35 (M35 by new and returning filers)
+   and whether M40 joins the third signal. That finishes Stage 3.
+2. **The Econ refresh** for "Ask the atlas" (A43), if not yet done: in Econ, `econ atlas-ingest --ref <merged commit>`,
+   the sha in `config/atlas.yaml`, `econ index --kb atlas`, commit.
+3. **At the owner's word, the plan's "After Stage 3"** (`docs/eda-plan.md`): review the signals and gaps with the
+   owner, source data for the gaps worth filling (free first), and only then design the analyses that answer the five
+   questions; OQ27's test (c), funding within institutions, comes then.
+
+### Stage 1's list (history)
+
 1. **The owner's call:** publish the evidence atlas (merge to the branch Pages serves) and review its plain English;
    Stage 1 is complete (every lens and attachment profiled, U0 to U98; summary in
    `docs/stage-1-summary.md` and section 9). Stage 2 begins when the owner says. OQ11 (a sector check of the
@@ -1350,13 +1386,12 @@ and BLADE stays ruled out.
 
 ## For the owner
 
-The owner's questions are kept in **`docs/owner-questions.md`**: open ones (OQ2 to OQ4 and OQ11), those the owner is asking IP
-Australia (OQ5 to OQ7: the evidence behind IP Australia's digital-tools reading of the provisional rise and the heavy
-filers, the trade mark expedite fall, whether ABNs are added later or no longer collected; OQ5 and OQ7 reworded after
-the audit, A10) and three the audit added to the same request (OQ12 to OQ14: the 55.6% individuals' base, the 2018
-Madrid gap, design origins; A8), deferred ones,
-and every answer with its date. Nothing there blocks Stage 1. Add new questions there, and move answers to its
-"Answered" table.
+The owner's questions are kept in **`docs/owner-questions.md`**; add new ones there (next: OQ37) and move answers to its
+"Answered" table (next: A45). As at 11 December 2026:
+- **For the owner:** OQ26, OQ28 and OQ35 (with the review of section 8); OQ4, OQ11, OQ20, OQ21 and OQ22 (data and
+  checks, none blocking).
+- **For IP Australia (the owner's request):** OQ5 to OQ7, OQ12 to OQ14, OQ17, OQ18, OQ25 and OQ36; OQ28 proposed.
+- **Deferred:** OQ8 to OQ10, until Stage 3 ends.
 
 ## Conventions to keep
 
@@ -1379,7 +1414,7 @@ and every answer with its date. Nothing there blocks Stage 1. Add new questions 
   same age.
 - Corrections to the institutions link go in `analysis/eda/institutions/*.csv`; `uv run python -m eda.build
   institution_rights institutions` rebuilds both in seconds, and the tests check the link.
-- Next free ADR: 0048.
+- Next free ADR: 0059.
 - The atlas's audit page reads the record's tables (sections 5.1 and 5.2 of `docs/audit-ip-australia.md`): keep their
   layout, and after changing the record, the benchmark or `analysis/atlas/content/audit.yaml`, rerun
   `python -m atlas.build` and commit `evidence/data/` (ADR 0025).

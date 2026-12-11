@@ -7,6 +7,12 @@ method is ADR 0046; the name match as tested is ADR 0047. The website is frozen 
 Section 8 of the notebook drafts the two tables the plan asks for, for the owner's review. Every observation is an
 association (observational) or a description: none is a cause.
 
+**Since then (as at 11 December 2026):** the website freeze was lifted the same day (A34, ADR 0049), and the atlas
+shows every Stage 3 observation, each with its chain from the signal it tests. M39 and M40 were added on 4 November
+(A36, section 9 below); every observation was audited against its output (ADR 0057) and read against the others (ADR
+0058). What remains before Stage 3 is finished is the owner's review of section 8's two tables, with OQ26, OQ28, OQ35
+and whether M40 joins the third signal.
+
 **Completed in the review of 3 November 2026** (the owner's request to find and correct gaps in every stage, A33, ADR
 0048). The first pass's section 0 listed every Stage 2 signal carried to Stage 3 as taken up; eighteen were not (B15,
 B16, B22 among suppliers, B24's large taxpayers, B26, B28's attachments, B31, B35, B38, B43, B44, B46, B47, B49, B52,
@@ -96,13 +102,17 @@ no earlier figure changed.
 | `industries` | M21, M22, M37 | Innovation not seen to go with IP; patents follow business R&D within value added; B43's items hold |
 | `institutions` | M23, M24, M38 | Research intensity is one measure; commercialisation weak at the same spend; patent-cited research across kinds |
 
-## 4. Stage 2 readings that Stage 3 revises (waiting for the atlas)
+## 4. Stage 2 readings that Stage 3 revises
 
 B13 (M5), B17 (M7), B25 (M10), B29 (M14), B32 (M18; first given as B33), B37 (M25), B40, B42 and B60 (M21, M22), B45 (M23) and B62
 (M24); from the review, B15 (M26), B16 (M27), B49 (M28, M34), B22 and B24 (M29), B26 (M30), B31, B58 and B59 (M31), B28
-(M32), B35 (M33), B47 (M34), B38 (M35), B52 and B56 (M36), B43 (M37), and B44 and B46 (M38). Notebook 2 and the atlas
-keep their Stage 2 wording until the owner lifts the freeze; notebooks 1 and 2 gained additions in the review (U124 to
-U127, B63), which the atlas does not yet show.
+(M32), B35 (M33), B47 (M34), B38 (M35), B52 and B56 (M36), B43 (M37), and B44 and B46 (M38). Each earlier page on the atlas
+shows Stage 3's outcome under its observation, with a link (ADR 0049); notebook 2 keeps its Stage 2 wording, with
+additions from the review (U124 to U127 in notebook 1, B63), which the atlas also shows.
+
+*Corrected (11 December 2026; ADR 0058, addendum): the heading said "waiting for the atlas", and the paragraph said the
+atlas kept its Stage 2 wording until the freeze was lifted and did not yet show U124 to U127 and B63. The freeze was
+lifted on 3 November 2026 (A34).*
 
 ## 5. Early signals and data gaps
 
