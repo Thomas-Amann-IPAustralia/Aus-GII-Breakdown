@@ -1,0 +1,22 @@
+group,model,per,estimate,low,high,patents
+all,"count (Poisson, incidence rate ratio per year)",applicant,1.1105,1.0957,1.1256,181012
+all,"lag to the last child (OLS, years per year)",applicant,0.9384,0.9279,0.9489,23123
+all,"count (Poisson, incidence rate ratio per year)",backlog,1.1391,1.0936,1.1865,181012
+all,"lag to the last child (OLS, years per year)",backlog,1.003,0.9765,1.0295,23123
+all,"count (Poisson, incidence rate ratio per year)",scrutiny,1.8701,1.6764,2.0863,181012
+all,"lag to the last child (OLS, years per year)",scrutiny,0.6369,0.5024,0.7714,23123
+all,"lag to the last child (OLS, years per year)","total, alone",0.9428,0.9338,0.9517,23123
+pharmaceuticals,"count (Poisson, incidence rate ratio per year)",applicant,1.1569,1.1107,1.2051,18591
+pharmaceuticals,"lag to the last child (OLS, years per year)",applicant,0.9637,0.9398,0.9875,2994
+pharmaceuticals,"count (Poisson, incidence rate ratio per year)",backlog,1.153,1.0365,1.2825,18591
+pharmaceuticals,"lag to the last child (OLS, years per year)",backlog,0.9534,0.8816,1.0253,2994
+pharmaceuticals,"count (Poisson, incidence rate ratio per year)",scrutiny,1.5646,1.1852,2.0654,18591
+pharmaceuticals,"lag to the last child (OLS, years per year)",scrutiny,0.4812,0.1047,0.8578,2994
+pharmaceuticals,"lag to the last child (OLS, years per year)","total, alone",0.9491,0.9258,0.9723,2994
+medical devices,"count (Poisson, incidence rate ratio per year)",applicant,1.1879,1.1598,1.2165,37148
+medical devices,"lag to the last child (OLS, years per year)",applicant,0.9626,0.9479,0.9774,6810
+medical devices,"count (Poisson, incidence rate ratio per year)",backlog,1.4126,1.3187,1.5131,37148
+medical devices,"lag to the last child (OLS, years per year)",backlog,1.0279,0.9834,1.0724,6810
+medical devices,"count (Poisson, incidence rate ratio per year)",scrutiny,1.4253,1.1691,1.7377,37148
+medical devices,"lag to the last child (OLS, years per year)",scrutiny,0.7892,0.6389,0.9395,6810
+medical devices,"lag to the last child (OLS, years per year)","total, alone",0.9583,0.9449,0.9717,6810

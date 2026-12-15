@@ -1,0 +1,5 @@
+sector,children,within_window_share,before_advertised_share,after_window_share,days_after_advertised_median
+medical devices,7255,0.7139,0.2737,0.0124,77.0
+other,15276,0.6072,0.3768,0.016,61.0
+pharmaceuticals,3190,0.6708,0.3166,0.0125,75.0
+,25721,0.6452,0.3403,0.0145,69.0

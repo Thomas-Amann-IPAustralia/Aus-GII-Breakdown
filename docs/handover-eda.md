@@ -2,7 +2,33 @@
 
 For the next Claude Code session. Read `CLAUDE.md` first, then `docs/eda-plan.md`.
 
-**Latest (2026-11-14): the observations read against each other; nine incongruities corrected; B40's Stage 3
+**Latest (2026-12-15): two IP Australia papers on patent pendency checked against the atlas** (ADR 0059). The
+owner added ERP 23 (computer-implemented inventions) and ERP 19 (pharmaceuticals and medical devices) to
+`scratch-folder/` as Markdown, and asked for their claims to be cross-analysed against the atlas, to test the new
+evidence against the repository's. Done:
+- **The report:** `docs/cross-check-pendency-papers.md`: 36 claims, each matched to observations and given a verdict
+  on the audit's scale (corroborated 2, consistent 10, qualified 8, disputed 1, contradicted 0, not testable 15).
+- **The script:** `analysis/audit/pendency_papers.py` (`cd analysis && uv run python -m audit.pendency_papers
+  [decomposition descriptives cohorts divisionals hazards]`; about three minutes after `eda.build`), outputs in
+  `analysis/audit/output/pendency/`. It rebuilds the papers' split of pendency from IP RAPID's examination events
+  (parts add up for 99.87% of 181,012 granted first filings of 2004 to 2016) and fits a yearly hazard model of
+  renewal with two clocks.
+- **What holds:** scrutiny a median 15 days (mean 22.3); grant rates 54.33% to 68.46%; the pharmaceutical cohort's
+  wider reach, fewer expedited, frequent directions; divisionals rising with each part of pendency.
+- **What does not:** the papers' lead (applicant-side delay with more lapses, stronger for CIIs) holds from grant
+  (1.038; computer fields 1.106) and reverses at the same patent age (0.939; 0.954, not detected). M40's contrast
+  follows the clock the same way (1.133 at the same age, 0.956 from grant): a plausible answer to OQ28. "About 20%"
+  still in force is disputed (48.97% at the end of 2022). Divisionals: 64.52% are filed in the three months after the
+  parent's acceptance is advertised, so the "evergreening window" reading is qualified. The device cohort holds 149
+  patents with an extension of term.
+- **Not changed:** no notebook cell, observation or atlas page. Glossary: parts of pendency, clock, yearly hazard
+  model, incidence rate ratio, direction to request examination, CII, Orange Book, virtual patent marking.
+- **For the owner:** OQ37 (add to the request to IP Australia, with OQ28: the papers' tables, ERP 23's clock, models at
+  the same age, the device cohort's size, the "20%" end date); OQ38 (add two Stage 3 observations: pendency parts
+  against years in force under both clocks, revisiting M40 and M5; divisionals against their parent's pendency,
+  revisiting B15 and M26). Adopt nothing yet.
+
+**Earlier (2026-11-14): the observations read against each other; nine incongruities corrected; B40's Stage 3
 outcome is now "holds"** (ADR 0058). The owner asked for an analysis of the observations for any incongruity, then for
 every correction and for the agents question to go to IP Australia (A42). Done:
 - **Method:** each of the 231 observations' notebook text with its atlas headline and revisit lines, compared across

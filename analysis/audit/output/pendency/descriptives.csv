@@ -1,0 +1,85 @@
+measure,value
+"grant rate by year of filing, granted_all: lowest",0.5433
+"grant rate by year of filing, granted_all: highest",0.6846
+"grant rate by year of filing, granted_first: lowest",0.5429
+"grant rate by year of filing, granted_first: highest",0.6913
+"grant rate by year of filing, granted_examined: lowest",0.6645
+"grant rate by year of filing, granted_examined: highest",0.7771
+granted first filings in force at 2018-12-31,0.7056
+granted first filings in force at 2020-12-31,0.6097
+granted first filings in force at 2022-12-31,0.4897
+all: applications,299845.0
+all: granted,186206.0
+all: grant_rate,0.621
+all: granted_us_share,0.7611
+all: university_share,0.0386
+all: offices_median,6.0
+all: expedited_share,0.0388
+all: directed_share,0.6261
+all: unprompted_share,0.4031
+all: postponed_share,0.6655
+all: extended_share,0.0025
+all: extended,469.0
+all: cited_5y_share,0.8761
+all: citations_5y_median,6.0
+all: australian_share,0.0954
+computer fields: applications,19557.0
+computer fields: granted,10443.0
+computer fields: grant_rate,0.534
+computer fields: granted_us_share,0.7673
+computer fields: university_share,0.0114
+computer fields: offices_median,5.0
+computer fields: expedited_share,0.0906
+computer fields: directed_share,0.507
+computer fields: unprompted_share,0.5549
+computer fields: postponed_share,0.6854
+computer fields: extended_share,0.0
+computer fields: extended,0.0
+computer fields: cited_5y_share,0.8708
+computer fields: citations_5y_median,10.0
+computer fields: australian_share,0.122
+other fields: applications,280288.0
+other fields: granted,175763.0
+other fields: grant_rate,0.6271
+other fields: granted_us_share,0.7607
+other fields: university_share,0.0405
+other fields: offices_median,6.0
+other fields: expedited_share,0.0353
+other fields: directed_share,0.6342
+other fields: unprompted_share,0.394
+other fields: postponed_share,0.6644
+other fields: extended_share,0.0027
+other fields: extended,469.0
+other fields: cited_5y_share,0.8765
+other fields: citations_5y_median,5.0
+other fields: australian_share,0.0936
+pharmaceuticals (A61P): applications,32230.0
+pharmaceuticals (A61P): granted,18892.0
+pharmaceuticals (A61P): grant_rate,0.5862
+pharmaceuticals (A61P): granted_us_share,0.7792
+pharmaceuticals (A61P): university_share,0.0771
+pharmaceuticals (A61P): offices_median,10.0
+pharmaceuticals (A61P): expedited_share,0.0193
+pharmaceuticals (A61P): directed_share,0.7018
+pharmaceuticals (A61P): unprompted_share,0.3091
+pharmaceuticals (A61P): postponed_share,0.6462
+pharmaceuticals (A61P): extended_share,0.0147
+pharmaceuticals (A61P): extended,277.0
+pharmaceuticals (A61P): cited_5y_share,0.9157
+pharmaceuticals (A61P): citations_5y_median,6.0
+pharmaceuticals (A61P): australian_share,0.0402
+"medical devices (A61, not A61P or A61D): applications",60638.0
+"medical devices (A61, not A61P or A61D): granted",37824.0
+"medical devices (A61, not A61P or A61D): grant_rate",0.6238
+"medical devices (A61, not A61P or A61D): granted_us_share",0.7879
+"medical devices (A61, not A61P or A61D): university_share",0.0612
+"medical devices (A61, not A61P or A61D): offices_median",6.0
+"medical devices (A61, not A61P or A61D): expedited_share",0.0271
+"medical devices (A61, not A61P or A61D): directed_share",0.6993
+"medical devices (A61, not A61P or A61D): unprompted_share",0.3274
+"medical devices (A61, not A61P or A61D): postponed_share",0.688
+"medical devices (A61, not A61P or A61D): extended_share",0.0039
+"medical devices (A61, not A61P or A61D): extended",149.0
+"medical devices (A61, not A61P or A61D): cited_5y_share",0.9379
+"medical devices (A61, not A61P or A61D): citations_5y_median",9.0
+"medical devices (A61, not A61P or A61D): australian_share",0.0399
